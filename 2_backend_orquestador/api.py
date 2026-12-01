@@ -220,10 +220,10 @@ def login_vulnerable():
 
 if __name__ == "__main__":
     import os
-    app.run(host=os.getenv("API_HOST", "127.0.0.1"), port=5000, debug=False)
+    app.run(host=os.getenv("API_HOST", "0.0.0.0"), port=5000, debug=False)
 
 #0.0.0.0 bloquea 
 #127.0.0.1 aprueba
 #git add 2_backend_orquestador/api.py
-#git commit -m "Cambio Host"
+#git commit -m "prueba bloqueo"
 #git push origin main
